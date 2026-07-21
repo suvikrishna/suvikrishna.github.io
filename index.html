@@ -1,104 +1,1251 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Suvidha Gopala Krishna | Senior Business Analyst</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Your Name] — Senior Business Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0C0F; --panel:#11151A; --panel-2:#151A21;
+    --line:#232B34; --line-2:#36414D;
+    --text:#E6EBF0; --body-c:#C3CDD7; --dim:#8B98A5; --dim-2:#5E6B78;
+    --accent:#C8A44D; --flag:#B75C46; --cool:#6E93A8;
+    --display:"Archivo", system-ui, sans-serif;
+    --body:"Source Serif 4", Georgia, serif;
+    --mono:"IBM Plex Mono", ui-monospace, monospace;
+    --max:1140px; --nav:58px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; background:var(--bg)}
+  body{margin:0; background:var(--bg); color:var(--body-c);
+    font-family:var(--body); font-size:17px; line-height:1.65; font-weight:300; -webkit-font-smoothing:antialiased}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 32px}
+  p{margin:0 0 15px; max-width:66ch}
+  strong{font-weight:600; color:var(--text)}
+  em{font-style:italic; color:var(--text)}
 
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    
-    <link rel="stylesheet" href="style.css">
+  /* nav */
+  .nav{position:sticky; top:0; z-index:50; height:var(--nav);
+    background:rgba(10,12,15,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .nav .wrap{height:100%; display:flex; align-items:center; justify-content:space-between; gap:24px}
+  .brand{font-family:var(--display); font-weight:600; font-size:14px; color:var(--text);
+    letter-spacing:-.01em; text-decoration:none; white-space:nowrap}
+  .brand span{color:var(--dim-2); font-weight:500}
+  .navlinks{display:flex; gap:22px; list-style:none; margin:0; padding:0;
+    font-family:var(--mono); font-size:11px; letter-spacing:.06em}
+  .navlinks a{color:var(--dim); text-decoration:none; padding:4px 0; border-bottom:1px solid transparent; cursor:pointer}
+  .navlinks a:hover{color:var(--text)}
+  .navlinks a.on{color:var(--accent); border-bottom-color:var(--accent)}
+  .cta{font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-decoration:none;
+    border:1px solid var(--accent); color:var(--accent); padding:8px 14px; white-space:nowrap; cursor:pointer}
+  .cta:hover{background:var(--accent); color:var(--bg)}
+
+  /* hero */
+  .hero{padding:104px 0 0}
+  .kicker{font-family:var(--mono); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--accent); margin:0 0 28px}
+  h1{font-family:var(--display); font-weight:600; font-size:clamp(31px,4.4vw,50px);
+    line-height:1.14; letter-spacing:-.03em; margin:0 0 24px; max-width:21ch; color:#F2F5F8}
+  h1 span{color:var(--dim)}
+  .hero p{font-size:18.5px; max-width:64ch}
+  .hero-cta{display:flex; flex-wrap:wrap; gap:10px; margin:34px 0 0}
+  .btn{font-family:var(--mono); font-size:11.5px; letter-spacing:.06em; text-decoration:none;
+    padding:11px 18px; border:1px solid var(--line-2); color:var(--text); cursor:pointer; background:none}
+  .btn:hover{border-color:var(--accent); color:var(--accent)}
+  .btn.solid{background:var(--accent); border-color:var(--accent); color:var(--bg); font-weight:500}
+  .btn.solid:hover{background:transparent; color:var(--accent)}
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin:76px 0 0}
+  .stat{background:var(--bg); padding:24px 24px 26px 0}
+  .stats .stat:not(:first-child){padding-left:24px}
+  .stat .v{font-family:var(--display); font-weight:600; font-size:25px; letter-spacing:-.02em; color:var(--text)}
+  .stat .l{font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--dim-2); margin-top:8px; line-height:1.6}
+
+  /* sections */
+  section[id]{scroll-margin-top:var(--nav)}
+  .sec{padding:92px 0; border-top:1px solid var(--line)}
+  .sec-head{margin:0 0 42px}
+  .sec-num{font-family:var(--mono); font-size:10.5px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--dim-2); margin:0 0 16px; display:flex; align-items:center; gap:12px}
+  .sec-num b{color:var(--accent); font-weight:400}
+  .sec-num i{height:1px; background:var(--line); width:50px; display:block}
+  h2{font-family:var(--display); font-weight:600; font-size:clamp(25px,2.9vw,34px);
+    letter-spacing:-.022em; line-height:1.2; margin:0 0 16px; color:var(--text); max-width:24ch}
+  .standfirst{font-size:18px; color:var(--dim); max-width:66ch; margin:0}
+  h3{font-family:var(--display); font-weight:600; font-size:19px; margin:0 0 8px;
+    letter-spacing:-.008em; color:var(--text)}
+  h4{font-family:var(--display); font-weight:600; font-size:15px; margin:0 0 6px; color:var(--text)}
+  .lab{font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--dim-2); margin:0 0 10px}
+  p + .lab, ul + .lab, ol + .lab, .figure + .lab, .grid + .lab{margin-top:28px}
+
+  /* about */
+  .caps{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line)}
+  .cap{background:var(--panel); padding:20px}
+  .cap p{margin:0; font-size:15px; line-height:1.6; color:var(--dim); max-width:none}
+
+  /* experience */
+  .job{display:grid; grid-template-columns:230px 1fr; gap:40px; padding:28px 0; border-top:1px solid var(--line)}
+  .job:first-of-type{border-top:0}
+  .job .meta{font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--dim-2); line-height:1.9; margin:0}
+  .job .meta b{display:block; color:var(--accent); font-weight:400}
+  .job p{margin:0}
+  .job .chiprow{margin-top:12px}
+
+  /* phase track */
+  .track{display:flex; border:1px solid var(--line-2); background:var(--panel)}
+  .phase{flex:1; appearance:none; border:0; border-right:1px solid var(--line); background:transparent;
+    cursor:pointer; padding:15px 12px 17px; text-align:left; font-family:var(--mono); transition:background .16s}
+  .phase:last-child{border-right:0}
+  .phase .n{display:block; font-size:9.5px; letter-spacing:.1em; color:var(--dim-2); margin-bottom:7px}
+  .phase .t{display:block; font-size:11.5px; color:var(--dim); line-height:1.35}
+  .phase:hover{background:var(--panel-2)} .phase:hover .t{color:var(--text)}
+  .phase[aria-selected="true"]{background:var(--panel-2); box-shadow:inset 0 2px 0 var(--accent)}
+  .phase[aria-selected="true"] .n{color:var(--accent)}
+  .phase[aria-selected="true"] .t{color:var(--text)}
+  .phase:focus-visible{outline:1px solid var(--accent); outline-offset:-1px}
+  .panel{border:1px solid var(--line-2); border-top:0; background:var(--panel-2); padding:28px; min-height:214px}
+  .panel h3{font-size:20px}
+  .panel > p{margin:0 0 22px}
+  .hint{font-family:var(--mono); font-size:10.5px; color:var(--dim-2); margin:12px 0 0}
+
+  /* chips */
+  .chiprow{display:flex; flex-wrap:wrap; gap:6px; padding:0; margin:0; list-style:none;
+    font-family:var(--mono); font-size:11px}
+  .chiprow li{border:1px solid var(--line); background:var(--panel); padding:5px 10px; color:var(--dim)}
+  .chiprow li.key{border-color:var(--accent); color:var(--accent)}
+  .chiprow li.key::before{content:"● "; font-size:8px; vertical-align:2px}
+
+  /* cases */
+  .disclaimer{font-family:var(--mono); font-size:10.5px; line-height:1.75; color:var(--dim-2);
+    border-left:1px solid var(--line-2); padding:6px 0 6px 14px; margin:0 0 36px; max-width:74ch}
+  .case{border:1px solid var(--line); background:var(--panel-2)}
+  .case + .case{margin-top:24px}
+  .case-head{padding:28px 30px 26px; border-bottom:1px solid var(--line); background:var(--panel)}
+  .case-meta{display:flex; flex-wrap:wrap; gap:10px; font-family:var(--mono); font-size:10px;
+    letter-spacing:.12em; text-transform:uppercase; margin:0 0 12px}
+  .case-meta span{color:var(--dim-2)}
+  .case-meta span.a{color:var(--accent)}
+  .case-head h3{font-size:23px; letter-spacing:-.018em; margin-bottom:12px; max-width:30ch}
+  .case-head p{margin:0; color:var(--dim); font-size:16.5px}
+  .case-body{padding:30px}
+  .approach{margin:0; padding:0; list-style:none; display:grid; gap:9px; max-width:72ch; counter-reset:a}
+  .approach li{padding-left:28px; position:relative; font-size:16px}
+  .approach li::before{content:counter(a,decimal-leading-zero); counter-increment:a;
+    position:absolute; left:0; top:2px; font-family:var(--mono); font-size:10px; color:var(--accent)}
+  .findings{margin:0; padding:0; list-style:none; display:grid; gap:8px; max-width:72ch}
+  .findings li{padding-left:20px; position:relative; font-size:16px}
+  .findings li::before{content:"—"; position:absolute; left:0; color:var(--accent)}
+
+  /* figures */
+  .figure{border:1px solid var(--line); background:var(--panel); padding:22px; margin:0}
+  .figure + .figure{margin-top:12px}
+  .figure svg{width:100%; height:auto; display:block}
+  .figcap{font-family:var(--mono); font-size:10.5px; line-height:1.7; color:var(--dim-2);
+    margin:18px 0 0; padding-top:14px; border-top:1px solid var(--line)}
+  .figcap b{color:var(--text); font-weight:500}
+  .slot{border:1px dashed var(--line-2); background:var(--panel); padding:34px 22px; text-align:center}
+  .slot .t{font-family:var(--display); font-size:15px; color:var(--dim); font-weight:500}
+  .slot .s{font-family:var(--mono); font-size:10.5px; color:var(--dim-2); margin-top:8px; letter-spacing:.06em}
+  .slot + .slot{margin-top:12px}
+
+  table{width:100%; border-collapse:collapse; font-family:var(--mono); font-size:11.5px}
+  caption{text-align:left; font-family:var(--mono); font-size:10.5px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--dim-2); padding-bottom:12px}
+  th,td{border:1px solid var(--line); padding:9px 10px; text-align:center; color:var(--dim); vertical-align:top}
+  th{font-weight:500; color:var(--text); background:var(--panel-2)}
+  td.l,th.l{text-align:left}
+  td.l{color:var(--text)}
+  td.w{color:var(--cool)}
+  tr.total td{border-top:1px solid var(--line-2); color:var(--text); font-weight:500; background:var(--panel-2)}
+  .win{color:var(--accent) !important}
+  th.win{box-shadow:inset 0 2px 0 var(--accent)}
+
+  .gap{display:grid; grid-template-columns:1fr 1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line)}
+  .gaphead{background:var(--panel-2); padding:10px 14px; font-family:var(--mono); font-size:10px;
+    letter-spacing:.12em; text-transform:uppercase; color:var(--dim-2)}
+  .gaphead.mid{color:var(--flag)}
+  .gapcell{background:var(--panel); padding:14px; font-size:14.5px; line-height:1.55}
+  .gapcell.mid{color:var(--flag); font-family:var(--mono); font-size:11.5px; line-height:1.6}
+
+  .kpis{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
+    border:1px solid var(--line); margin:0 0 12px}
+  .kpi{background:var(--panel-2); padding:16px}
+  .kpi .v{font-family:var(--display); font-weight:600; font-size:24px; letter-spacing:-.02em;
+    line-height:1.1; color:var(--text)}
+  .kpi .l{font-family:var(--mono); font-size:9.5px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--dim-2); margin-top:9px; line-height:1.5}
+  .kpi .d{font-family:var(--mono); font-size:10.5px; color:var(--accent); margin-top:6px}
+  .charts{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line)}
+  .chart{background:var(--panel-2); padding:16px}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+
+  /* accordions */
+  .cards{display:grid; gap:1px; background:var(--line); border:1px solid var(--line)}
+  details{background:var(--panel)}
+  summary{list-style:none; cursor:pointer; padding:20px 22px; display:flex;
+    justify-content:space-between; align-items:baseline; gap:18px}
+  summary::-webkit-details-marker{display:none}
+  summary:focus-visible{outline:1px solid var(--accent); outline-offset:-1px}
+  summary:hover .sum-t{color:var(--accent)}
+  .sum-t{font-family:var(--display); font-weight:500; font-size:18px; color:var(--text); transition:color .16s}
+  .sum-t span{display:block; font-family:var(--mono); font-size:10px; font-weight:400;
+    letter-spacing:.1em; text-transform:uppercase; color:var(--dim-2); margin-top:6px}
+  .plus{font-family:var(--mono); font-size:16px; color:var(--dim-2); flex:none; transition:transform .2s; display:inline-block}
+  details[open] .plus{transform:rotate(45deg); color:var(--accent)}
+  details[open] summary{background:var(--panel-2)}
+  .body{padding:20px 22px 24px; border-top:1px solid var(--line)}
+  .body p:last-child{margin-bottom:0}
+  .body .lab{margin-top:18px}
+  .body > .lab:first-child{margin-top:0}
+
+  /* contact */
+  .contactbox{display:grid; grid-template-columns:1fr auto; gap:40px; align-items:center;
+    border:1px solid var(--line-2); background:var(--panel); padding:40px}
+  .contactbox h2{margin:0 0 10px}
+  .contactbox p{margin:0; color:var(--dim)}
+  footer{border-top:1px solid var(--line); padding:26px 0 40px}
+  footer p{font-family:var(--mono); font-size:10.5px; color:var(--dim-2); margin:0;
+    display:flex; justify-content:space-between; gap:20px; max-width:none; flex-wrap:wrap}
+  footer a{color:var(--dim); text-decoration:none}
+  footer a:hover{color:var(--accent)}
+
+  @media (max-width:900px){
+    .navlinks{display:none}
+    .stats{grid-template-columns:1fr 1fr}
+    .stats .stat, .stats .stat:not(:first-child){padding:20px 0}
+    .job{grid-template-columns:1fr; gap:12px}
+    .caps,.grid2{grid-template-columns:1fr}
+    .contactbox{grid-template-columns:1fr; gap:24px; padding:28px}
+  }
+  @media (max-width:760px){
+    .hero{padding:60px 0 0} .sec{padding:60px 0}
+    .track{flex-direction:column}
+    .phase{border-right:0; border-bottom:1px solid var(--line)}
+    .phase[aria-selected="true"]{box-shadow:inset 2px 0 0 var(--accent)}
+    .gap,.kpis,.charts{grid-template-columns:1fr}
+    .case-head,.case-body{padding:22px}
+    .figure{overflow-x:auto}
+    .scrollable svg,.scrollable table{min-width:700px}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none !important; transition:none !important} html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
 
-    <header>
-        <div class="container">
-            <img src="images/portrait_placeholder.png" alt="Suvidha Gopala Krishna" class="profile-pic">
-            <h1>Suvidha Gopala Krishna</h1>
-            <p>Senior Business Analyst | 12 Years of Experience</p>
-            <p>Currently at Fidelity Investment</p>
-            <button id="contactBtn">Contact Me</button>
-        </div>
-    </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#36414D"/></marker>
+  <marker id="ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#C8A44D"/></marker>
+  <marker id="arf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#B75C46"/></marker>
+</defs></svg>
 
-    <section id="about" class="container">
-        <h2>Professional Summary</h2>
-        <p>
-            Results-driven Senior Business Analyst with over 14 years of experience 
-            in financial services, business process optimization, stakeholder management, 
-            and data-driven decision-making. Currently contributing to strategic initiatives 
-            at Fidelity, delivering scalable solutions that align technology with business goals.
-        </p>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">[Your Name] <span>· Senior Business Analyst</span></a>
+    <ul class="navlinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#ai">AI</a></li>
+      <li><a href="#techniques">Techniques</a></li>
+    </ul>
+    <a class="cta" href="#contact">Get in touch</a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero wrap">
+    <p class="kicker">Senior Business Analyst · Finance &amp; Telecom</p>
+    <h1>Translating business strategy into execution. <span>And staying beyond go-live to see whether the value landed.</span></h1>
+    <p>Strategic Senior Business Analyst with 12+ years enabling enterprise digital transformation across finance and telecom. I facilitate strategic prioritisation, provide data-driven recommendations, and support senior leaders in making informed roadmap and investment decisions.</p>
+    <div class="hero-cta">
+      <a class="btn solid" href="#work">Selected work</a>
+      <a class="btn" href="mailto:[your.email@domain.com]">Email</a>
+      <a class="btn" href="[linkedin-url]">LinkedIn</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="v">12+ yrs</div><div class="l">Business analysis</div></div>
+      <div class="stat"><div class="v">2 domains</div><div class="l">Finance &amp; telecom</div></div>
+      <div class="stat"><div class="v">End to end</div><div class="l">Assessment to value realisation</div></div>
+      <div class="stat"><div class="v">Both sides</div><div class="l">Of AI — as product, as practice</div></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <!-- 01 ABOUT -->
+    <section id="about" class="sec" style="border-top:0">
+      <div class="sec-head">
+        <p class="sec-num"><b>01</b><i></i>About</p>
+        <h2>Strategy into execution, across two regulated domains.</h2>
+        <p class="standfirst">Strategic Senior Business Analyst with 12+ years of experience enabling enterprise digital transformation across finance and telecom.</p>
+      </div>
+
+      <div class="grid2" style="gap:56px; margin-bottom:44px">
+        <div>
+          <p>I translate business strategy into execution by facilitating strategic prioritisation, providing data-driven recommendations, and enabling senior leaders to make informed roadmap and investment decisions. My work sits between business, technology and enterprise architecture teams — modernising business processes, aligning cross-functional dependencies, and delivering measurable business value.</p>
+          <p>Twelve years across CRM, payments, billing, master data and workplace retirement operations. The domains differ; the method does not. I would rather be assessed on the method, which is why this site leads with artefacts rather than logos.</p>
+          <p>I engage at any phase of an initiative, including those already in flight, and I stay beyond go-live — to measure whether the intended value was realised and to identify where the next increment of improvement sits.</p>
+        </div>
+        <div>
+          <p class="lab">Domains &amp; areas</p>
+          <ul class="chiprow" style="margin-bottom:22px">
+            <li>CRM</li><li>Payments</li><li>Billing</li><li>Regulatory &amp; GDPR</li><li>Master data (MDM)</li>
+            <li>Workplace retirement</li><li>Fund setup</li><li>Investment approval</li><li>Pricing discovery</li>
+            <li>Data migration</li><li>UI modernisation</li>
+          </ul>
+          <p class="lab">Toolkit</p>
+          <ul class="chiprow">
+            <li>Visio</li><li>Miro</li><li>Jira</li><li>Confluence</li><li>Excel</li><li>Copilot</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="lab">Core capabilities</p>
+      <div class="caps">
+        <div class="cap"><h4>Stakeholder management</h4><p>Aligning business, technology, architecture and governance stakeholders on a single agreed outcome, and holding that alignment as scope and constraints move.</p></div>
+        <div class="cap"><h4>Requirements elicitation</h4><p>Interviews, workshops, document analysis and observation to move from strategic intent to requirements a delivery team can act on without interpretation.</p></div>
+        <div class="cap"><h4>Workshop facilitation</h4><p>Structured sessions designed to close a specific decision, with the outcome, the options considered and the trade-offs accepted all recorded.</p></div>
+        <div class="cap"><h4>Live visual modelling</h4><p>Modelling processes, journeys and states in the room while the discussion is happening, so participants validate the model as it forms rather than review it weeks later.</p></div>
+        <div class="cap"><h4>Current state &amp; gap analysis</h4><p>Establishing how the business works today, quantifying the distance to the target state, and sizing what closing that gap requires.</p></div>
+        <div class="cap"><h4>Process modelling &amp; analysis</h4><p>Swimlane, flow and state models at the level where handoffs, rework loops and control points become visible and measurable.</p></div>
+        <div class="cap"><h4>Decision &amp; prioritisation analysis</h4><p>Weighted decision matrices, decision trees, MoSCoW and cost-benefit analysis to support roadmap, investment and sequencing decisions.</p></div>
+        <div class="cap"><h4>Data analysis &amp; insight</h4><p>Interrogating operational data to produce evidence-based recommendations, benefit baselines and the measures a change will be judged against.</p></div>
+      </div>
+
+      <p class="lab">Experience</p>
+      <div class="job">
+        <p class="meta"><b>Telecom · UK provider</b>6 years<br>CRM · Payments · Billing</p>
+        <div>
+          <h3>End-to-end project ownership</h3>
+          <p>Delivered projects from initial assessment through requirements, design, go-live and post-go-live support: enhancements to the CRM application, payments changes to meet regulatory and GDPR obligations, and billing system enhancements where defects reach customers directly.</p>
+          <ul class="chiprow"><li>Requirements</li><li>Regulatory / GDPR</li><li>Billing</li><li>Go-live &amp; hypercare</li></ul>
+        </div>
+      </div>
+      <div class="job">
+        <p class="meta"><b>Merchant provider</b>1 year<br>Data &amp; migration</p>
+        <div>
+          <h3>Data analysis and platform migration</h3>
+          <p>Data analysis and migration from one platform to another: source-to-target mapping, reconciliation, and the exception handling that undocumented data always requires.</p>
+          <ul class="chiprow"><li>Data mapping</li><li>Reconciliation</li><li>Migration</li></ul>
+        </div>
+      </div>
+      <div class="job">
+        <p class="meta"><b>Financial services</b>5 years<br>Workplace retirement</p>
+        <div>
+          <h3>Operations, master data and modernisation</h3>
+          <p>Internal initiatives to streamline financial operations, covering fund setup and the investment approval process, alongside discovery for pricing modernisation. On the MDM programme, separated PII from transactional data to establish a single source of truth, owning critical subject areas including bank and contact information. Also led UI modernisation from discovery and analytics through requirements and the end-to-end journey.</p>
+          <ul class="chiprow"><li>MDM</li><li>PII segregation</li><li>Fund setup</li><li>Investment approval</li><li>Pricing discovery</li><li>UI modernisation</li></ul>
+        </div>
+      </div>
     </section>
 
-    <section id="expertise" class="container">
-        <h2>Core Expertise</h2>
-        <ul>
-            <li>Business Requirements Gathering & Documentation</li>
-            <li>Stakeholder Management & Cross-Functional Collaboration</li>
-            <li>Process Improvement & Gap Analysis</li>
-            <li>Agile & Waterfall Methodologies</li>
-            <li>Data Analysis & Reporting</li>
-            <li>Regulatory & Financial Systems Knowledge</li>
-        </ul>
+    <!-- 02 WORK -->
+    <section id="work" class="sec">
+      <div class="sec-head">
+        <p class="sec-num"><b>02</b><i></i>Selected work</p>
+        <h2>Three problems, modelled end to end.</h2>
+        <p class="standfirst">Generic problem statements based on situations I have worked. No client names, no client data; figures are illustrative. The artefacts are the subject, not the numbers.</p>
+      </div>
+
+      <!-- CASE 1 -->
+      <article class="case">
+        <div class="case-head">
+          <p class="case-meta"><span class="a">Case 01</span><span>Telecom</span><span>Billing &amp; care</span><span>Discovery → post go-live</span></p>
+          <h3>Billing disputes managed as a care problem rather than a billing problem</h3>
+          <p>A provider bills millions of accounts each month. A proportion of invoices generates a dispute; agents investigate manually across CRM, billing and mediation, then issue a goodwill credit to close the contact. The credit resolves the customer's issue but does not record the cause, and nothing routes that cause back to rating — so the same error recurs on the next bill run. Leadership saw credit values rising and interpreted it as agent behaviour.</p>
+        </div>
+        <div class="case-body">
+          <p class="lab">Approach</p>
+          <ol class="approach">
+            <li>Modelled the current state across four functions before evaluating any option, to establish where the defect originated rather than where it was being absorbed.</li>
+            <li>Modelled the invoice as a state machine as well as a process, since missing transitions are visible in a state model and not in a flow.</li>
+            <li>Applied Pareto analysis to dispute reasons to size the change and identify a scoped set of causes.</li>
+            <li>Agreed the outcome measure with the sponsor before build, so the release could not be assessed on handling time alone.</li>
+          </ol>
+
+          <p class="lab">Artefacts</p>
+          <div class="figure scrollable">
+            <svg viewBox="0 0 960 400" role="img" aria-label="As-is swimlane process model of the dispute to credit journey across customer, care agent, billing operations and rating and mediation">
+              <g font-family="var(--mono)">
+                <rect x="0" y="0" width="960" height="400" fill="var(--panel-2)"/>
+                <rect x="0" y="100" width="960" height="100" fill="var(--panel)"/>
+                <rect x="0" y="300" width="960" height="100" fill="var(--panel)"/>
+                <g stroke="var(--line)"><path d="M0 100H960M0 200H960M0 300H960M130 0V400"/></g>
+                <rect x="0" y="0" width="960" height="400" fill="none" stroke="var(--line-2)"/>
+                <g font-size="10" fill="var(--dim-2)" letter-spacing="1">
+                  <text x="12" y="54">CUSTOMER</text><text x="12" y="154">CARE AGENT</text>
+                  <text x="12" y="254">BILLING OPS</text><text x="12" y="348">RATING &amp;</text><text x="12" y="362">MEDIATION</text>
+                </g>
+                <g fill="var(--panel-2)" stroke="var(--line-2)">
+                  <rect x="150" y="304" width="140" height="46"/><rect x="150" y="204" width="140" height="46"/>
+                  <rect x="150" y="27" width="140" height="46"/><rect x="330" y="27" width="140" height="46"/>
+                  <rect x="330" y="115" width="140" height="46"/><rect x="510" y="115" width="140" height="46"/>
+                  <rect x="690" y="115" width="140" height="46"/><rect x="690" y="204" width="140" height="46"/>
+                </g>
+                <g font-size="11.5" fill="var(--text)" text-anchor="middle">
+                  <text x="220" y="322">Usage rated,</text><text x="220" y="337">charges applied</text>
+                  <text x="220" y="222">Bill run —</text><text x="220" y="237">invoice issued</text>
+                  <text x="220" y="55">Receives invoice</text>
+                  <text x="400" y="47">Raises dispute</text><text x="400" y="62">(≤30 days)</text>
+                  <text x="400" y="135">Logs dispute</text><text x="400" y="150">in CRM</text>
+                  <text x="580" y="135">Checks CRM, billing</text><text x="580" y="150">&amp; mediation manually</text>
+                  <text x="760" y="135">Issues goodwill</text><text x="760" y="150">credit to close</text>
+                  <text x="760" y="224">Adjusts account,</text><text x="760" y="239">re-bills next cycle</text>
+                </g>
+                <g stroke="var(--line-2)" fill="none" marker-end="url(#ar)">
+                  <path d="M220 304V256"/><path d="M220 204V79"/><path d="M290 50H324"/>
+                  <path d="M400 73V109"/><path d="M470 138H504"/><path d="M650 138H684"/><path d="M760 161V198"/>
+                </g>
+                <path d="M760 250V378H220V354" stroke="var(--flag)" fill="none" stroke-dasharray="5 4" marker-end="url(#arf)"/>
+                <g font-size="10" fill="var(--flag)">
+                  <text x="486" y="180">! no single view (3 systems)</text>
+                  <text x="668" y="180">! cause not recorded</text>
+                  <text x="240" y="393">! not present today: the cause does not return to rating, so the error recurs on the next bill run</text>
+                </g>
+              </g>
+            </svg>
+            <p class="figcap"><b>Fig. 1 — Current-state process model.</b> Four functions, dispute through to credit. The dashed transition is the feedback path that does not exist today. The annotations mark where manual effort is spent, all of it downstream of the point at which the defect is created.</p>
+          </div>
+
+          <div class="figure scrollable">
+            <svg viewBox="0 0 960 330" role="img" aria-label="State diagram of the invoice lifecycle from rated through disputed, investigated, adjusted and closed">
+              <g font-family="var(--mono)">
+                <g fill="var(--panel-2)" stroke="var(--line-2)">
+                  <rect x="30" y="40" width="130" height="44" rx="2"/><rect x="240" y="40" width="130" height="44" rx="2"/>
+                  <rect x="450" y="40" width="130" height="44" rx="2"/><rect x="790" y="40" width="130" height="44" rx="2"/>
+                  <rect x="450" y="150" width="130" height="44" rx="2"/><rect x="620" y="150" width="130" height="44" rx="2"/>
+                  <rect x="790" y="150" width="130" height="44" rx="2"/><rect x="620" y="255" width="130" height="44" rx="2"/>
+                  <rect x="790" y="255" width="130" height="44" rx="2"/>
+                </g>
+                <g fill="none" stroke="var(--accent)">
+                  <rect x="794" y="44" width="122" height="36" rx="1"/><rect x="794" y="259" width="122" height="36" rx="1"/>
+                </g>
+                <g font-size="11.5" fill="var(--text)" text-anchor="middle">
+                  <text x="95" y="67">Rated</text><text x="305" y="67">Invoiced</text><text x="515" y="67">Delivered</text>
+                  <text x="855" y="67">Paid</text><text x="515" y="170">Disputed</text>
+                  <text x="685" y="170">Under</text><text x="685" y="185">investigation</text>
+                  <text x="855" y="170">Adjusted /</text><text x="855" y="185">credited</text>
+                  <text x="685" y="278">Dispute</text><text x="685" y="293">rejected</text>
+                  <text x="855" y="280">Closed</text>
+                </g>
+                <g stroke="var(--line-2)" fill="none" marker-end="url(#ar)">
+                  <path d="M160 62H234"/><path d="M370 62H444"/><path d="M580 62H784"/><path d="M515 84V144"/>
+                  <path d="M580 172H614"/><path d="M750 172H784"/><path d="M685 194V249"/><path d="M750 277H784"/>
+                  <path d="M855 194V210H305V88"/>
+                </g>
+                <g font-size="10.5" fill="var(--dim)">
+                  <text x="166" y="56">bill run</text><text x="376" y="56">issued</text><text x="590" y="56">payment received</text>
+                  <text x="524" y="118">dispute raised ≤30d</text><text x="586" y="166">triaged</text>
+                  <text x="756" y="166">error confirmed</text><text x="694" y="228">no error found</text>
+                  <text x="756" y="271">upheld</text>
+                  <text x="316" y="204">credit note → re-billed (revenue restated)</text>
+                </g>
+                <text x="30" y="318" font-size="10" fill="var(--flag)">! no transition back to Rated — the cause remains with the invoice and is not corrected upstream</text>
+              </g>
+            </svg>
+            <p class="figcap"><b>Fig. 2 — State model, invoice lifecycle.</b> Modelling states rather than steps identifies the transition that is absent. Adjusted → Rated became the requirement, and the basis of the business case.</p>
+          </div>
+
+          <p class="lab">Outcome</p>
+          <div class="figure">
+            <div class="kpis">
+              <div class="kpi"><div class="v">7.6</div><div class="l">Disputes per 1,000 invoices</div><div class="d">from 18.2</div></div>
+              <div class="kpi"><div class="v">4m 10s</div><div class="l">Avg dispute handling time</div><div class="d">from 11m 30s</div></div>
+              <div class="kpi"><div class="v">71%</div><div class="l">Resolved at first touch</div><div class="d">from 42%</div></div>
+              <div class="kpi"><div class="v">£1.9m</div><div class="l">Annualised credit leakage removed</div><div class="d">illustrative</div></div>
+            </div>
+            <div class="charts">
+              <div class="chart">
+                <svg viewBox="0 0 480 290" role="img" aria-label="Pareto chart of dispute reasons">
+                  <g font-family="var(--mono)" font-size="10">
+                    <text x="0" y="12" fill="var(--text)" font-size="10.5">Dispute reasons — share of volume</text>
+                    <g stroke="var(--line)"><path d="M50 230H466M50 180H466M50 130H466M50 80H466M50 30H466"/></g>
+                    <g fill="var(--dim-2)" text-anchor="end">
+                      <text x="42" y="234">0</text><text x="42" y="184">10</text><text x="42" y="134">20</text>
+                      <text x="42" y="84">30</text><text x="42" y="34">40</text>
+                    </g>
+                    <g fill="var(--accent)" fill-opacity=".85">
+                      <rect x="56" y="40" width="50" height="190"/><rect x="124" y="110" width="50" height="120"/>
+                      <rect x="192" y="150" width="50" height="80"/><rect x="260" y="175" width="50" height="55"/>
+                      <rect x="328" y="195" width="50" height="35"/><rect x="396" y="210" width="50" height="20"/>
+                    </g>
+                    <polyline points="81,154 149,106 217,74 285,52 353,38 421,30" fill="none" stroke="var(--cool)" stroke-width="1.5"/>
+                    <g fill="var(--cool)">
+                      <circle cx="81" cy="154" r="2.5"/><circle cx="149" cy="106" r="2.5"/><circle cx="217" cy="74" r="2.5"/>
+                      <circle cx="285" cy="52" r="2.5"/><circle cx="353" cy="38" r="2.5"/><circle cx="421" cy="30" r="2.5"/>
+                      <text x="466" y="24" font-size="9" text-anchor="end">cumulative</text>
+                    </g>
+                    <path d="M50 230H466" stroke="var(--line-2)"/>
+                    <g fill="var(--dim)" text-anchor="end">
+                      <text transform="translate(84,244) rotate(-40)">Rating error</text>
+                      <text transform="translate(152,244) rotate(-40)">Proration</text>
+                      <text transform="translate(220,244) rotate(-40)">Promo missed</text>
+                      <text transform="translate(288,244) rotate(-40)">Roaming</text>
+                      <text transform="translate(356,244) rotate(-40)">Duplicate</text>
+                      <text transform="translate(424,244) rotate(-40)">Other</text>
+                    </g>
+                    <text x="50" y="285" fill="var(--dim-2)">Two causes account for 62% of volume.</text>
+                  </g>
+                </svg>
+              </div>
+              <div class="chart">
+                <svg viewBox="0 0 480 290" role="img" aria-label="Trend of dispute rate per thousand invoices">
+                  <g font-family="var(--mono)" font-size="10">
+                    <text x="0" y="12" fill="var(--text)" font-size="10.5">Disputes per 1,000 invoices</text>
+                    <g stroke="var(--line)"><path d="M50 230H466M50 180H466M50 130H466M50 80H466M50 30H466"/></g>
+                    <g fill="var(--dim-2)" text-anchor="end">
+                      <text x="42" y="234">0</text><text x="42" y="184">5</text><text x="42" y="134">10</text>
+                      <text x="42" y="84">15</text><text x="42" y="34">20</text>
+                    </g>
+                    <path d="M50 150H466" stroke="var(--cool)" stroke-dasharray="6 4"/>
+                    <text x="466" y="146" fill="var(--cool)" text-anchor="end" font-size="9">target ≤ 8.0</text>
+                    <path d="M283 24V236" stroke="var(--flag)" stroke-dasharray="4 3"/>
+                    <text x="289" y="34" fill="var(--flag)" font-size="9">feedback loop live</text>
+                    <polyline points="60,48 116,54 171,41 227,59 283,106 338,132 394,149 450,154"
+                              fill="none" stroke="var(--accent)" stroke-width="2"/>
+                    <g fill="var(--bg)" stroke="var(--accent)">
+                      <circle cx="60" cy="48" r="3"/><circle cx="116" cy="54" r="3"/><circle cx="171" cy="41" r="3"/>
+                      <circle cx="227" cy="59" r="3"/><circle cx="283" cy="106" r="3"/><circle cx="338" cy="132" r="3"/>
+                      <circle cx="394" cy="149" r="3"/><circle cx="450" cy="154" r="3"/>
+                    </g>
+                    <path d="M50 230H466" stroke="var(--line-2)"/>
+                    <g fill="var(--dim-2)" text-anchor="middle">
+                      <text x="60" y="244">M1</text><text x="116" y="244">M2</text><text x="171" y="244">M3</text>
+                      <text x="227" y="244">M4</text><text x="283" y="244">M5</text><text x="338" y="244">M6</text>
+                      <text x="394" y="244">M7</text><text x="450" y="244">M8</text>
+                    </g>
+                    <text x="50" y="285" fill="var(--dim-2)">Measured for six months post go-live against baseline.</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            <p class="figcap"><b>Fig. 3 — Post go-live measurement.</b> Dispute rate is the outcome measure and was tracked against baseline after release. Handling time alone would have rewarded faster contact closure, which was a contributor to the original problem.</p>
+          </div>
+
+          <p class="lab">Observations</p>
+          <ul class="findings">
+            <li>The presenting problem — rising credit values — sat two functions downstream of its cause.</li>
+            <li>Pareto analysis reduced an open-ended platform discussion to a scoped change with an identifiable sponsor.</li>
+            <li>The state model contributed by identifying what was absent rather than describing what was present.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CASE 2 -->
+      <article class="case">
+        <div class="case-head">
+          <p class="case-meta"><span class="a">Case 02</span><span>Financial services</span><span>Workplace retirement</span><span>Discovery → design</span></p>
+          <h3>Fund setup taking eight weeks, with no single owner of the elapsed time</h3>
+          <p>Adding an investment fund to a platform requires governance approval followed by setup across operations and several data stores. Each function's own step is short and each reports within its SLA. The elapsed time accumulates between them: incomplete submissions are returned, attributes are re-keyed into systems that disagree, and the approval committee meets fortnightly — so a single missing attribute costs fourteen days of elapsed time and no measurable effort.</p>
+        </div>
+        <div class="case-body">
+          <p class="lab">Approach</p>
+          <ol class="approach">
+            <li>Baselined elapsed time per stage rather than effort per team, as elapsed time is the only measure that makes handoffs visible.</li>
+            <li>Modelled the rework loop as a state rather than an exception, so that it could be counted and assigned an owner.</li>
+            <li>Quantified the gap in terms each function already reported against, so the recommendation was not received as a resourcing argument.</li>
+            <li>Positioned master data as the mechanism that removes re-keying, rather than as a separate programme requiring its own case.</li>
+          </ol>
+
+          <p class="lab">Artefacts</p>
+          <div class="figure scrollable">
+            <svg viewBox="0 0 960 300" role="img" aria-label="State diagram of a fund setup request">
+              <g font-family="var(--mono)">
+                <g fill="var(--panel-2)" stroke="var(--line-2)">
+                  <rect x="20" y="40" width="125" height="44" rx="2"/><rect x="180" y="40" width="125" height="44" rx="2"/>
+                  <rect x="340" y="40" width="125" height="44" rx="2"/><rect x="500" y="40" width="125" height="44" rx="2"/>
+                  <rect x="660" y="40" width="125" height="44" rx="2"/><rect x="820" y="40" width="125" height="44" rx="2"/>
+                  <rect x="180" y="165" width="125" height="44" rx="2"/><rect x="340" y="165" width="125" height="44" rx="2"/>
+                  <rect x="820" y="165" width="125" height="44" rx="2"/>
+                </g>
+                <g fill="none" stroke="var(--accent)">
+                  <rect x="824" y="44" width="117" height="36" rx="1"/><rect x="344" y="169" width="117" height="36" rx="1"/>
+                  <rect x="824" y="169" width="117" height="36" rx="1"/>
+                </g>
+                <g font-size="11.5" fill="var(--text)" text-anchor="middle">
+                  <text x="82" y="67">Requested</text>
+                  <text x="242" y="60">Completeness</text><text x="242" y="75">check</text>
+                  <text x="402" y="60">Investment</text><text x="402" y="75">review</text>
+                  <text x="562" y="67">Approved</text>
+                  <text x="722" y="60">Ops &amp; data</text><text x="722" y="75">setup</text>
+                  <text x="882" y="67">Live</text>
+                  <text x="242" y="185">Info</text><text x="242" y="200">required</text>
+                  <text x="402" y="192">Rejected</text>
+                  <text x="882" y="185">Closed to</text><text x="882" y="200">new money</text>
+                </g>
+                <g stroke="var(--line-2)" fill="none" marker-end="url(#ar)">
+                  <path d="M145 62H174"/><path d="M305 62H334"/><path d="M465 62H494"/>
+                  <path d="M625 62H654"/><path d="M785 62H814"/><path d="M402 84V159"/><path d="M882 84V159"/>
+                </g>
+                <path d="M215 84V159" stroke="var(--flag)" fill="none" marker-end="url(#arf)"/>
+                <path d="M270 165V84" stroke="var(--flag)" fill="none" marker-end="url(#arf)"/>
+                <g font-size="10.5" fill="var(--dim)">
+                  <text x="152" y="56">submitted</text><text x="312" y="56">complete</text><text x="472" y="56">committee</text>
+                  <text x="632" y="56">instructed</text><text x="792" y="56">verified</text>
+                  <text x="410" y="130">not approved</text><text x="800" y="130">scheme decision</text>
+                </g>
+                <g font-size="10" fill="var(--flag)">
+                  <text x="20" y="130">! 41% of requests</text><text x="20" y="143">enter this loop</text>
+                  <text x="20" y="240">! Each loop costs a fortnight: the committee meets every two weeks, so one missing attribute costs</text>
+                  <text x="20" y="256">14 days of elapsed time and no measurable effort. No function's reporting captures it.</text>
+                </g>
+                <text x="20" y="285" font-size="10" fill="var(--accent)">→ Requirement: validate completeness at submission rather than at review; master the attribute set once rather than per system.</text>
+              </g>
+            </svg>
+            <p class="figcap"><b>Fig. 4 — State model, fund setup request.</b> The rework loop is modelled as a state rather than an exception. Represented as a state, it can be counted; once counted, it can be owned and targeted.</p>
+          </div>
+
+          <div class="figure">
+            <div class="gap">
+              <div class="gaphead">Current state</div>
+              <div class="gaphead mid">Gap</div>
+              <div class="gaphead">Target state</div>
+              <div class="gapcell">Requests are validated at review, after queuing and assignment.</div>
+              <div class="gapcell mid">No validation at capture · 41% rework rate · 14 days elapsed per loop</div>
+              <div class="gapcell">Mandatory attributes validated at submission; incomplete requests cannot be raised.</div>
+              <div class="gapcell">Key attributes are re-keyed into three systems, each treated as authoritative by a different team.</div>
+              <div class="gapcell mid">No single source of truth · manual reconciliation · unresolved ownership of the golden record</div>
+              <div class="gapcell">One mastered record distributed to consumers; downstream systems subscribe rather than re-key.</div>
+              <div class="gapcell">Each function reports against its own SLA; all report within tolerance.</div>
+              <div class="gapcell mid">No measure of elapsed time across handoffs · 64% of duration is wait, not work</div>
+              <div class="gapcell">End-to-end cycle time owned by an accountable role and reported alongside function SLAs.</div>
+            </div>
+            <p class="figcap"><b>Fig. 5 — Gap analysis.</b> The middle column carries the analysis. Current and target states are straightforward to agree; the gap is what is negotiated and funded, so it is quantified rather than described.</p>
+          </div>
+
+          <p class="lab">Outcome</p>
+          <div class="figure scrollable">
+            <div class="kpis">
+              <div class="kpi"><div class="v">52 → 28</div><div class="l">Days, request to live</div><div class="d">target</div></div>
+              <div class="kpi"><div class="v">41% → 12%</div><div class="l">Requests entering rework</div><div class="d">target</div></div>
+              <div class="kpi"><div class="v">3 → 1</div><div class="l">Systems holding fund attributes</div><div class="d">single source of truth</div></div>
+              <div class="kpi"><div class="v">64%</div><div class="l">Elapsed time spent waiting, not working</div><div class="d">as-is baseline</div></div>
+            </div>
+            <svg viewBox="0 0 960 300" role="img" aria-label="Cycle time by stage, as-is versus target">
+              <g font-family="var(--mono)" font-size="11">
+                <text x="0" y="12" fill="var(--text)">Cycle time by stage — elapsed days</text>
+                <g transform="translate(700,4)">
+                  <rect x="0" y="0" width="14" height="10" fill="var(--line-2)"/>
+                  <text x="20" y="9" fill="var(--dim-2)" font-size="10">as-is</text>
+                  <rect x="70" y="0" width="14" height="10" fill="var(--accent)"/>
+                  <text x="90" y="9" fill="var(--dim-2)" font-size="10">target</text>
+                </g>
+                <g stroke="var(--line)"><path d="M406 30V266M653 30V266M900 30V266"/></g>
+                <path d="M160 30V266" stroke="var(--line-2)"/>
+                <g fill="var(--text)" text-anchor="end" font-size="11">
+                  <text x="150" y="58">Completeness check</text><text x="150" y="96">Info-required rework</text>
+                  <text x="150" y="134">Investment review</text><text x="150" y="172">Ops setup</text>
+                  <text x="150" y="210">Data / MDM setup</text><text x="150" y="248">Verification</text>
+                </g>
+                <g fill="var(--line-2)">
+                  <rect x="160" y="44" width="296" height="12"/><rect x="160" y="82" width="444" height="12"/>
+                  <rect x="160" y="120" width="690" height="12"/><rect x="160" y="158" width="592" height="12"/>
+                  <rect x="160" y="196" width="345" height="12"/><rect x="160" y="234" width="197" height="12"/>
+                </g>
+                <g fill="var(--accent)" fill-opacity=".85">
+                  <rect x="160" y="58" width="99" height="12"/><rect x="160" y="96" width="99" height="12"/>
+                  <rect x="160" y="134" width="444" height="12"/><rect x="160" y="172" width="394" height="12"/>
+                  <rect x="160" y="210" width="197" height="12"/><rect x="160" y="248" width="148" height="12"/>
+                </g>
+                <g fill="var(--dim-2)" font-size="10">
+                  <text x="464" y="54">6</text><text x="612" y="92">9</text><text x="858" y="130">14</text>
+                  <text x="760" y="168">12</text><text x="513" y="206">7</text><text x="365" y="244">4</text>
+                </g>
+                <g fill="var(--accent)" font-size="10">
+                  <text x="267" y="68">2</text><text x="267" y="106">2</text><text x="612" y="144">9</text>
+                  <text x="562" y="182">8</text><text x="365" y="220">4</text><text x="316" y="258">3</text>
+                </g>
+                <path d="M160 266H900" stroke="var(--line-2)"/>
+                <g fill="var(--dim-2)" text-anchor="middle" font-size="10">
+                  <text x="160" y="280">0</text><text x="406" y="280">5</text><text x="653" y="280">10</text><text x="900" y="280">15</text>
+                </g>
+                <text x="160" y="296" fill="var(--dim-2)" font-size="10">Review is the longest stage; rework and re-keying are the stages fully within internal control.</text>
+              </g>
+            </svg>
+            <p class="figcap"><b>Fig. 6 — Cycle-time analysis, current vs target.</b> Measuring elapsed time per stage rather than effort per team makes the handoffs visible and gives the committee a basis for sequencing decisions.</p>
+          </div>
+
+          <p class="lab">Observations</p>
+          <ul class="findings">
+            <li>No function was failing. Each met its SLA; the elapsed time sat in the gaps between them, which no SLA covered.</li>
+            <li>An elapsed-time baseline gave the committee a basis for discussion other than headcount.</li>
+            <li>Master data was positioned by the outcome it enabled rather than as a data programme in its own right.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CASE 3 — ANALYTICS -->
+      <article class="case">
+        <div class="case-head">
+          <p class="case-meta"><span class="a">Case 03</span><span>Analytics</span><span>Operations performance</span><span>Question → data model → dashboard</span></p>
+          <h3>An operations dashboard built from the decision backwards</h3>
+          <p>An operations leadership team reviewed a monthly pack of eleven charts and left without a decision. The pack reported what had happened; it did not answer the questions the team was accountable for. Rather than redesign the charts, the work started by writing down the decisions the forum exists to make, then deriving the measures, the grain, and only then the visuals.</p>
+        </div>
+        <div class="case-body">
+          <p class="lab">Approach</p>
+          <ol class="approach">
+            <li>Agreed the decisions the forum makes each month, and the question each decision needs answered.</li>
+            <li>Defined each measure precisely — formula, grain, source, owner — and had the owner sign the definition before any build.</li>
+            <li>Modelled the data to the grain the questions require, rather than to the grain the source system happened to expose.</li>
+            <li>Designed one view per decision, with the exception drivers on the same screen as the headline number.</li>
+          </ol>
+
+          <p class="lab">Artefact 1 — Question set</p>
+          <div class="figure scrollable">
+            <table>
+              <caption>Decisions the forum makes → questions → measure</caption>
+              <thead><tr><th class="l">Decision</th><th class="l">Question it depends on</th><th class="l">Measure</th><th>Grain</th></tr></thead>
+              <tbody>
+                <tr><td class="l">Where to direct next month's fix capacity</td><td class="l">Which cause is generating the most rework, and is it growing?</td><td class="l">Rework volume &amp; share by cause</td><td>Cause × month</td></tr>
+                <tr><td class="l">Whether to escalate a segment</td><td class="l">Which customer segment is absorbing disproportionate credit value?</td><td class="l">Credit value per 1,000 invoices</td><td>Segment × month</td></tr>
+                <tr><td class="l">Whether last quarter's change worked</td><td class="l">Has the dispute rate moved against baseline, controlling for volume?</td><td class="l">Disputes per 1,000 invoices vs baseline</td><td>Month</td></tr>
+                <tr><td class="l">Whether to re-forecast the benefit</td><td class="l">Is realised leakage reduction tracking the business case?</td><td class="l">Leakage removed, actual vs case</td><td>Month, cumulative</td></tr>
+              </tbody>
+            </table>
+            <p class="figcap"><b>Fig. 7 — Question set.</b> The first artefact, and the one that removes most of the pack. A chart that does not support a decision in this table is not built. Four decisions produced four views, replacing eleven charts.</p>
+          </div>
+
+          <p class="lab">Artefact 2 — Data model</p>
+          <div class="figure scrollable">
+            <svg viewBox="0 0 960 340" role="img" aria-label="Star schema showing a dispute fact table surrounded by date, customer, plan, cause and channel dimensions">
+              <g font-family="var(--mono)">
+                <text x="0" y="14" font-size="11" fill="var(--text)">Dimensional model — grain: one row per dispute event</text>
+                <rect x="370" y="120" width="220" height="120" fill="var(--panel-2)" stroke="var(--accent)"/>
+                <rect x="370" y="120" width="220" height="26" fill="var(--panel)" stroke="var(--accent)"/>
+                <text x="382" y="138" font-size="11.5" fill="var(--accent)">FACT_DISPUTE</text>
+                <g font-size="10.5" fill="var(--dim)">
+                  <text x="382" y="164">date_key · customer_key</text>
+                  <text x="382" y="181">plan_key · cause_key · channel_key</text>
+                  <text x="382" y="203" fill="var(--text)">dispute_count</text>
+                  <text x="382" y="219" fill="var(--text)">credit_value · handling_seconds</text>
+                </g>
+
+                <g fill="var(--panel)" stroke="var(--line-2)">
+                  <rect x="60" y="50" width="180" height="70"/><rect x="60" y="230" width="180" height="70"/>
+                  <rect x="720" y="50" width="180" height="70"/><rect x="720" y="230" width="180" height="70"/>
+                  <rect x="390" y="290" width="180" height="50"/>
+                </g>
+                <g font-size="11" fill="var(--text)">
+                  <text x="72" y="70">DIM_DATE</text><text x="72" y="250">DIM_CUSTOMER</text>
+                  <text x="732" y="70">DIM_CAUSE</text><text x="732" y="250">DIM_PLAN</text>
+                  <text x="402" y="310">DIM_CHANNEL</text>
+                </g>
+                <g font-size="10" fill="var(--dim-2)">
+                  <text x="72" y="88">month · quarter · fiscal_period</text><text x="72" y="104">bill_run_flag</text>
+                  <text x="72" y="268">segment · tenure_band · region</text><text x="72" y="284">scd_type_2</text>
+                  <text x="732" y="88">cause · cause_group</text><text x="732" y="104">owning_function</text>
+                  <text x="732" y="268">plan_family · price_point</text><text x="732" y="284">scd_type_2</text>
+                  <text x="402" y="328">channel · self_serve_flag</text>
+                </g>
+                <g stroke="var(--line-2)" fill="none">
+                  <path d="M240 85H305V150H364"/><path d="M240 265H305V210H364"/>
+                  <path d="M720 85H655V150H596"/><path d="M720 265H655V210H596"/>
+                  <path d="M480 290V246"/>
+                </g>
+                <g font-size="9" fill="var(--dim-2)">
+                  <text x="310" y="144">1:∞</text><text x="310" y="222">1:∞</text>
+                  <text x="632" y="144">1:∞</text><text x="632" y="222">1:∞</text>
+                </g>
+                <text x="0" y="332" font-size="10" fill="var(--dim-2)">Conformed dimensions — DIM_DATE and DIM_CUSTOMER are shared with the billing and care marts.</text>
+              </g>
+            </svg>
+            <p class="figcap"><b>Fig. 8 — Dimensional model.</b> Grain stated first, because it settles most later arguments. Slowly-changing dimensions on customer and plan mean a dispute is attributed to the segment the customer was in at the time, not the segment they are in today — which is the difference between a trend and an artefact.</p>
+          </div>
+
+          <p class="lab">Artefact 3 — Measure dictionary</p>
+          <div class="figure scrollable">
+            <table>
+              <caption>Measure definitions — agreed with the owner before build</caption>
+              <thead><tr><th class="l">Measure</th><th class="l">Definition</th><th>Grain</th><th>Source</th><th>Owner</th></tr></thead>
+              <tbody>
+                <tr><td class="l">Dispute rate</td><td class="l">Disputes raised ÷ invoices issued × 1,000. Excludes duplicate contacts within 48h.</td><td>Month</td><td>FACT_DISPUTE</td><td>Care ops</td></tr>
+                <tr><td class="l">Credit value</td><td class="l">Sum of credits applied against a disputed invoice. Goodwill and corrective credits reported separately.</td><td>Month × cause</td><td>Billing</td><td>Finance</td></tr>
+                <tr><td class="l">First-touch resolution</td><td class="l">Disputes closed on the first contact ÷ disputes raised. Reopened within 14 days counts as not resolved.</td><td>Month</td><td>CRM</td><td>Care ops</td></tr>
+                <tr><td class="l">Leakage removed</td><td class="l">Baseline credit run-rate less actual, cumulative from release. Baseline fixed at go-live, not re-based.</td><td>Month, cumulative</td><td>Derived</td><td>Sponsor</td></tr>
+              </tbody>
+            </table>
+            <p class="figcap"><b>Fig. 9 — Measure dictionary.</b> The exclusions carry the weight: "reopened within 14 days counts as not resolved" is the clause that stops the measure being met by closing contacts early. Definitions are agreed with the named owner before build, not defended after it.</p>
+          </div>
+
+          <p class="lab">Artefact 4 — Dashboard</p>
+          <div class="figure">
+            <div class="kpis">
+              <div class="kpi"><div class="v">7.6</div><div class="l">Dispute rate / 1,000</div><div class="d">↓ vs baseline 18.2</div></div>
+              <div class="kpi"><div class="v">£142k</div><div class="l">Credit value, month</div><div class="d">↓ 9% vs prior</div></div>
+              <div class="kpi"><div class="v">71%</div><div class="l">First-touch resolution</div><div class="d">target 70%</div></div>
+              <div class="kpi"><div class="v">£1.9m</div><div class="l">Leakage removed, cumulative</div><div class="d">case: £1.6m</div></div>
+            </div>
+            <div class="charts">
+              <div class="chart">
+                <svg viewBox="0 0 480 300" role="img" aria-label="Stacked column chart of credit value by cause over six months">
+                  <g font-family="var(--mono)" font-size="10">
+                    <text x="0" y="12" fill="var(--text)" font-size="10.5">Credit value by cause — £k per month</text>
+                    <g stroke="var(--line)"><path d="M46 230H466M46 180H466M46 130H466M46 80H466M46 30H466"/></g>
+                    <g fill="var(--dim-2)" text-anchor="end">
+                      <text x="38" y="234">0</text><text x="38" y="184">50</text><text x="38" y="134">100</text>
+                      <text x="38" y="84">150</text><text x="38" y="34">200</text>
+                    </g>
+                    <g stroke="none">
+                      <g fill="var(--accent)" fill-opacity=".9">
+                        <rect x="60" y="146" width="46" height="84"/><rect x="128" y="152" width="46" height="78"/>
+                        <rect x="196" y="149" width="46" height="81"/><rect x="264" y="172" width="46" height="58"/>
+                        <rect x="332" y="188" width="46" height="42"/><rect x="400" y="196" width="46" height="34"/>
+                      </g>
+                      <g fill="var(--cool)" fill-opacity=".85">
+                        <rect x="60" y="98" width="46" height="48"/><rect x="128" y="106" width="46" height="46"/>
+                        <rect x="196" y="102" width="46" height="47"/><rect x="264" y="128" width="46" height="44"/>
+                        <rect x="332" y="147" width="46" height="41"/><rect x="400" y="157" width="46" height="39"/>
+                      </g>
+                      <g fill="var(--line-2)">
+                        <rect x="60" y="66" width="46" height="32"/><rect x="128" y="72" width="46" height="34"/>
+                        <rect x="196" y="70" width="46" height="32"/><rect x="264" y="97" width="46" height="31"/>
+                        <rect x="332" y="117" width="46" height="30"/><rect x="400" y="128" width="46" height="29"/>
+                      </g>
+                    </g>
+                    <path d="M46 230H466" stroke="var(--line-2)"/>
+                    <g fill="var(--dim-2)" text-anchor="middle">
+                      <text x="83" y="244">M3</text><text x="151" y="244">M4</text><text x="219" y="244">M5</text>
+                      <text x="287" y="244">M6</text><text x="355" y="244">M7</text><text x="423" y="244">M8</text>
+                    </g>
+                    <g transform="translate(46,262)">
+                      <rect x="0" y="0" width="10" height="10" fill="var(--accent)"/><text x="15" y="9" fill="var(--dim-2)">Rating error</text>
+                      <rect x="110" y="0" width="10" height="10" fill="var(--cool)"/><text x="125" y="9" fill="var(--dim-2)">Proration</text>
+                      <rect x="210" y="0" width="10" height="10" fill="var(--line-2)"/><text x="225" y="9" fill="var(--dim-2)">All other</text>
+                    </g>
+                    <text x="46" y="294" fill="var(--dim-2)">Release landed in M5; rating-error credits fall first, as expected.</text>
+                  </g>
+                </svg>
+              </div>
+              <div class="chart">
+                <svg viewBox="0 0 480 300" role="img" aria-label="Horizontal bar chart of credit value per thousand invoices by customer segment">
+                  <g font-family="var(--mono)" font-size="10">
+                    <text x="0" y="12" fill="var(--text)" font-size="10.5">Credit value per 1,000 invoices — by segment</text>
+                    <g stroke="var(--line)"><path d="M150 30V232M255 30V232M360 30V232M465 30V232"/></g>
+                    <path d="M150 30V232" stroke="var(--line-2)"/>
+                    <g fill="var(--text)" text-anchor="end">
+                      <text x="142" y="54">Enterprise</text><text x="142" y="90">SME</text>
+                      <text x="142" y="126">Consumer — postpaid</text><text x="142" y="162">Consumer — prepaid</text>
+                      <text x="142" y="198">Legacy plans</text>
+                    </g>
+                    <g fill="var(--accent)" fill-opacity=".85">
+                      <rect x="150" y="42" width="88" height="14"/><rect x="150" y="78" width="61" height="14"/>
+                      <rect x="150" y="114" width="126" height="14"/><rect x="150" y="150" width="42" height="14"/>
+                    </g>
+                    <rect x="150" y="186" width="298" height="14" fill="var(--flag)" fill-opacity=".9"/>
+                    <g fill="var(--dim)" font-size="9.5">
+                      <text x="246" y="53">£84</text><text x="219" y="89">£58</text><text x="284" y="125">£120</text>
+                      <text x="200" y="161">£40</text>
+                    </g>
+                    <text x="456" y="197" fill="var(--flag)" font-size="9.5" text-anchor="end">£284</text>
+                    <path d="M150 232H465" stroke="var(--line-2)"/>
+                    <g fill="var(--dim-2)" text-anchor="middle">
+                      <text x="150" y="246">0</text><text x="255" y="246">100</text><text x="360" y="246">200</text><text x="465" y="246">300</text>
+                    </g>
+                    <text x="0" y="272" fill="var(--flag)">Legacy plans: 4% of invoices, 31% of credit value.</text>
+                    <text x="0" y="288" fill="var(--dim-2)">Exception driver surfaced beside the headline, not in an appendix.</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            <p class="figcap"><b>Fig. 10 — Dashboard, one view per decision.</b> Each view answers a question from Fig. 7 and shows the exception driver next to the headline number, so the forum can act within the meeting rather than commission analysis to be brought back next month. Built in Excel over the mart in Fig. 8 — refreshable, owned by the business, no new platform.</p>
+          </div>
+
+          <p class="lab">Observations</p>
+          <ul class="findings">
+            <li>Most of the value came before any chart existed: writing down the decision, then the question, then the measure.</li>
+            <li>The exclusions in a measure definition determine the behaviour it drives, so they are agreed with the owner in advance and in writing.</li>
+            <li>Eleven charts became four views. The reduction was the deliverable, not a side effect.</li>
+          </ul>
+        </div>
+      </article>
     </section>
 
-    <section id="experience" class="container">
-        <h2>Professional Experience</h2>
-
-        <!-- Fidelity Investments -->
-        <div class="project-card">
-            <h3>Principal Business Analyst – Fidelity</h3>
-            <p>
-                Leading requirement analysis and solution design for enterprise-level 
-                financial platforms. Collaborating with product, technology, and compliance 
-                teams to deliver high-impact digital transformation initiatives.
-            </p>
-        </div>
-
-        <!-- Fidelity Insformation Services -->
-        <div class="project-card">
-            <h3>Fidelity Insformation Services</h3>
-            <p>
-                Extensive experience across financial services, delivering successful 
-                system implementations, driving operational efficiency, and supporting 
-                large-scale change management programs.
-            </p>
-        </div>
-
-        <!-- NTT Data -->
-        <div class="project-card">
-            <h3>NTT Data</h3>
-            <p>
-                Extensive experience across financial services, delivering successful 
-                system implementations, driving operational efficiency, and supporting 
-                large-scale change management programs.
-            </p>
-        </div>
+    <!-- 03 APPROACH -->
+    <section id="approach" class="sec">
+      <div class="sec-head">
+        <p class="sec-num"><b>03</b><i></i>Approach</p>
+        <h2>Engaging at any phase, including in flight.</h2>
+        <p class="standfirst">The contribution differs depending on when an analyst joins. Each phase below sets out what I do, the techniques applied, and the artefacts produced.</p>
+      </div>
+      <div class="track" role="tablist" aria-label="Delivery phase">
+        <button class="phase" role="tab" aria-selected="true" data-i="0"><span class="n">01</span><span class="t">Discovery</span></button>
+        <button class="phase" role="tab" aria-selected="false" data-i="1"><span class="n">02</span><span class="t">Requirements</span></button>
+        <button class="phase" role="tab" aria-selected="false" data-i="2"><span class="n">03</span><span class="t">Design</span></button>
+        <button class="phase" role="tab" aria-selected="false" data-i="3"><span class="n">04</span><span class="t">Build &amp; test</span></button>
+        <button class="phase" role="tab" aria-selected="false" data-i="4"><span class="n">05</span><span class="t">Go-live</span></button>
+        <button class="phase" role="tab" aria-selected="false" data-i="5"><span class="n">06</span><span class="t">Value realisation</span></button>
+      </div>
+      <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+      <p class="hint">← / → to move between phases</p>
     </section>
 
-    <section id="contact" class="container">
-        <h2>Contact</h2>
+    <!-- 04 AI -->
+    <section id="ai" class="sec">
+      <div class="sec-head">
+        <p class="sec-num"><b>04</b><i></i>AI use cases</p>
+        <h2>Analysing AI products, and using AI to analyse.</h2>
+        <p class="standfirst">Two distinct claims, kept separate. Both described as problem classes rather than named engagements.</p>
+      </div>
 
-        <div class="contact-icons">
-            <a href="mailto:suvi.krishna@gmail.com" target="_blank">
-                <i class="fas fa-envelope"></i>
-            </a>
+      <p class="lab">As the analyst on AI-enabled products</p>
+      <div class="cards" style="margin-bottom:28px">
+        <details open>
+          <summary><span class="sum-t">Decisioning and recommendation systems<span>Rules, eligibility criteria &amp; journeys</span></span><span class="plus" aria-hidden="true">+</span></summary>
+          <div class="body">
+            <p class="lab">Problem class</p>
+            <p>Customers in a complex product face a decision they are not equipped to make, and the appropriate action varies by circumstance — eligibility, applicable provisions, whether they are on track, what capacity they have. The cost of that inaction is carried by the business.</p>
+            <p class="lab">The analyst's scope</p>
+            <p>Not the model: the rules the model is assessed against. That means mapping current-state journeys for each customer type and product variant, translating the criteria — age, location, plan type, eligibility flags — into an explicit matrix of which recommendation applies to whom, and securing agreement on that matrix across marketing, infrastructure, model owners, governance and business stakeholders.</p>
+            <p class="lab">Where the difficulty sits</p>
+            <p>Once a recommendation becomes specific enough to be useful, governance will ask whether it constitutes advice. That boundary is a requirement, documented before build, not a legal footnote added afterwards.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="sum-t">AI-assisted contact handling<span>Automated logging, sentiment &amp; intent</span></span><span class="plus" aria-hidden="true">+</span></summary>
+          <div class="body">
+            <p class="lab">Problem class</p>
+            <p>Agents log every contact manually and enter each one without context. The logging is a cost on handling time and the resulting notes are inconsistent enough to be of limited use downstream.</p>
+            <p class="lab">The analyst's scope</p>
+            <p>Defining what "logged" must mean for the systems that consume it, the permitted uses of sentiment and intent, and where human judgement remains in the loop. The extraction is the straightforward half; consent, retention and accuracy requirements determine whether it ships.</p>
+            <p class="lab">Scope of my involvement</p>
+            <p>Shaping and early analysis, not an end-to-end delivery.</p>
+          </div>
+        </details>
+      </div>
 
-            <a href="https://www.linkedin.com/in/suvidha-gopala-krishna-48813b68/" target="_blank">
-                <i class="fab fa-linkedin"></i>
-            </a>
-        </div>
+      <p class="lab">In my own analysis</p>
+      <div class="cards">
+        <details>
+          <summary><span class="sum-t">Document analysis at volume<span>Legacy specifications</span></span><span class="plus" aria-hidden="true">+</span></summary>
+          <div class="body">
+            <p>Hundred-page legacy specifications hold much of the current-state truth and are a common reason discovery extends. I summarise, then interrogate — putting direct questions to the document until the behaviour is clear and the gaps are identified. A gap found in discovery is an adjustment; the same gap found in build is a change request.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="sum-t">Data interrogation ahead of a workshop<span>Analysis &amp; sentiment</span></span><span class="plus" aria-hidden="true">+</span></summary>
+          <div class="body">
+            <p>Questioning operational data directly to identify the patterns worth taking to stakeholders, including sentiment across customer contacts. It shortens the distance between a hypothesis and evidence, and a session that opens with evidence spends less time reconciling anecdotes.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="sum-t">Preparation and first drafts<span>Discovery, workshops, user stories</span></span><span class="plus" aria-hidden="true">+</span></summary>
+          <div class="body">
+            <p>Discovery and workshop preparation, and first-pass user stories. The analysis remains mine; the drafting does not need to be. It returns hours to the sessions themselves rather than to the pack.</p>
+          </div>
+        </details>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 Suvidha Gopala Krishna. All rights reserved.</p>
-    </footer>
+    <!-- 05 TECHNIQUES -->
+    <section id="techniques" class="sec">
+      <div class="sec-head">
+        <p class="sec-num"><b>05</b><i></i>Techniques</p>
+        <h2>BABOK-aligned technique library.</h2>
+        <p class="standfirst">A technique's purpose is to make a disagreement explicit enough to settle. The list matters less than selecting the one the situation requires.</p>
+      </div>
 
-    <script src="script.js"></script>
+      <div class="caps" style="margin-bottom:8px">
+        <div class="cap">
+          <p class="lab">Strategy &amp; problem framing</p>
+          <ul class="chiprow">
+            <li class="key">Gap analysis</li><li class="key">Root cause analysis</li><li>5 Whys / fishbone</li>
+            <li>Business capability analysis</li><li>SWOT</li><li>PESTLE</li><li>Business case</li><li>Scope modelling</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <p class="lab">Current state &amp; process</p>
+          <ul class="chiprow">
+            <li class="key">Current state analysis</li><li class="key">Process modelling</li><li>Swimlane / BPMN</li>
+            <li class="key">Document analysis</li><li>Process analysis</li><li>Observation</li><li>Interface analysis</li><li>Data mining</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <p class="lab">Elicitation &amp; collaboration</p>
+          <ul class="chiprow">
+            <li class="key">Facilitated workshops</li><li class="key">Live visual modelling</li><li class="key">Stakeholder map</li>
+            <li>Interviews</li><li>Brainstorming</li><li>Focus groups</li><li>Surveys</li><li>RACI</li><li>Personas</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <p class="lab">Decision &amp; prioritisation</p>
+          <ul class="chiprow">
+            <li class="key">Decision matrix</li><li class="key">Decision analysis</li><li>Decision trees &amp; tables</li>
+            <li class="key">MoSCoW</li><li>Risk analysis</li><li>Cost-benefit analysis</li><li>Backlog management</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <p class="lab">Requirements &amp; solution</p>
+          <ul class="chiprow">
+            <li class="key">User stories</li><li class="key">State modelling</li><li>Use cases &amp; scenarios</li>
+            <li>Business rules analysis</li><li>Data modelling</li><li>Data dictionary</li><li>Traceability</li><li>Prototyping</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <p class="lab">Validation &amp; measurement</p>
+          <ul class="chiprow">
+            <li class="key">KPIs &amp; metrics</li><li>Acceptance &amp; evaluation</li><li>Non-functional analysis</li>
+            <li>Reviews &amp; walkthroughs</li><li>Reconciliation</li><li>Lessons learned</li>
+          </ul>
+        </div>
+      </div>
+      <p style="font-family:var(--mono); font-size:10.5px; color:var(--dim-2); margin:0 0 34px">
+        <span style="color:var(--accent)">●</span> applied most frequently</p>
+
+      <p class="lab">Sample artefacts</p>
+      <div class="figure scrollable">
+        <table>
+          <caption>Weighted decision matrix — target platform selection (generic example)</caption>
+          <thead>
+            <tr>
+              <th class="l">Criterion</th><th>Weight</th>
+              <th>Option A<br><span style="color:var(--dim-2);font-weight:400">Extend current</span></th>
+              <th class="win">Option B<br><span style="color:var(--dim-2);font-weight:400">Vendor platform</span></th>
+              <th>Option C<br><span style="color:var(--dim-2);font-weight:400">Build new</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="l">Regulatory &amp; audit fit <span style="color:var(--accent)">▲ threshold</span></td><td class="w">25%</td><td>3 · 0.75</td><td class="win">5 · 1.25</td><td>4 · 1.00</td></tr>
+            <tr><td class="l">Data migration effort</td><td class="w">20%</td><td>5 · 1.00</td><td class="win">3 · 0.60</td><td>2 · 0.40</td></tr>
+            <tr><td class="l">Total cost of ownership</td><td class="w">20%</td><td>4 · 0.80</td><td class="win">3 · 0.60</td><td>2 · 0.40</td></tr>
+            <tr><td class="l">Time to first release</td><td class="w">15%</td><td>4 · 0.60</td><td class="win">4 · 0.60</td><td>1 · 0.15</td></tr>
+            <tr><td class="l">Vendor viability / lock-in</td><td class="w">10%</td><td>4 · 0.40</td><td class="win">2 · 0.20</td><td>5 · 0.50</td></tr>
+            <tr><td class="l">Internal skills fit</td><td class="w">10%</td><td>5 · 0.50</td><td class="win">3 · 0.30</td><td>3 · 0.30</td></tr>
+            <tr class="total"><td class="l">Weighted total</td><td class="w">100%</td><td>4.05</td><td class="win">3.55</td><td>2.75</td></tr>
+          </tbody>
+        </table>
+        <p class="figcap"><b>Fig. 11 — Decision matrix (weighted scoring).</b> Option A scores highest; Option B was selected. Regulatory fit was agreed as a threshold criterion rather than a tradeable one, and Option A did not clear it. Weights and thresholds are agreed before scoring, which is what separates making a decision from ratifying one.</p>
+      </div>
+
+      <div class="figure scrollable">
+        <svg viewBox="0 0 960 400" role="img" aria-label="Decision tree comparing remediate, extend and replace options with probabilities and expected monetary value">
+          <g font-family="var(--mono)">
+            <text x="0" y="14" font-size="11" fill="var(--text)">Legacy interface — remediate, extend or replace? Value over 3 years, £m (generic example)</text>
+            <rect x="30" y="178" width="24" height="24" fill="var(--panel-2)" stroke="var(--accent)"/>
+            <text x="42" y="222" font-size="10" fill="var(--dim-2)" text-anchor="middle">decision</text>
+            <g stroke="var(--accent)" fill="none" marker-end="url(#ara)"><path d="M54 190H200V70H387"/></g>
+            <g stroke="var(--line-2)" fill="none" marker-end="url(#ar)">
+              <path d="M54 190H387"/><path d="M54 190H200V310H387"/>
+            </g>
+            <g font-size="11">
+              <text x="208" y="62" fill="var(--accent)">Remediate now · cost 0.4</text>
+              <text x="208" y="182" fill="var(--dim)">Extend · cost 1.1</text>
+              <text x="208" y="302" fill="var(--dim)">Replace · cost 2.4</text>
+            </g>
+            <g fill="var(--panel-2)"><circle cx="400" cy="70" r="13" stroke="var(--accent)"/>
+              <circle cx="400" cy="190" r="13" stroke="var(--line-2)"/><circle cx="400" cy="310" r="13" stroke="var(--line-2)"/></g>
+            <text x="400" y="95" font-size="9" fill="var(--dim-2)" text-anchor="middle">chance</text>
+            <g stroke="var(--accent)" fill="none" marker-end="url(#ara)">
+              <path d="M413 70H560V40H634"/><path d="M413 70H560V100H634"/>
+            </g>
+            <g stroke="var(--line-2)" fill="none" marker-end="url(#ar)">
+              <path d="M413 190H560V160H634"/><path d="M413 190H560V220H634"/>
+              <path d="M413 310H560V280H634"/><path d="M413 310H560V340H634"/>
+            </g>
+            <g font-size="10" fill="var(--dim)">
+              <text x="566" y="34">35%</text><text x="566" y="116">65%</text>
+              <text x="566" y="154">45%</text><text x="566" y="236">55%</text>
+              <text x="566" y="274">70%</text><text x="566" y="356">30%</text>
+            </g>
+            <g fill="var(--panel)" stroke="var(--line-2)">
+              <rect x="634" y="27" width="182" height="26"/><rect x="634" y="87" width="182" height="26"/>
+              <rect x="634" y="147" width="182" height="26"/><rect x="634" y="207" width="182" height="26"/>
+              <rect x="634" y="267" width="182" height="26"/><rect x="634" y="327" width="182" height="26"/>
+            </g>
+            <g font-size="11" fill="var(--dim)">
+              <text x="644" y="44">Defect recurs · −1.0</text><text x="644" y="104">Holds · −0.4</text>
+              <text x="644" y="164">Scope grows · −1.6</text><text x="644" y="224">Contained · −1.1</text>
+              <text x="644" y="284">Benefit lands · −0.6</text><text x="644" y="344">Delayed · −2.0</text>
+            </g>
+            <g font-size="11" text-anchor="end">
+              <text x="950" y="66" fill="var(--accent)">EMV −0.61 ◄ selected</text>
+              <text x="950" y="186" fill="var(--dim-2)">EMV −1.33</text>
+              <text x="950" y="306" fill="var(--dim-2)">EMV −1.02</text>
+            </g>
+            <text x="0" y="392" font-size="10" fill="var(--dim-2)">Sensitivity: at a five-year horizon, Replace returns the higher EMV. The horizon was the decision the tree surfaced.</text>
+          </g>
+        </svg>
+        <p class="figcap"><b>Fig. 12 — Decision tree with expected monetary value.</b> Applied where options carry materially different risk rather than different cost. The output of value is the sensitivity: it identifies the assumption the decision rests on and returns that assumption to the sponsor for agreement.</p>
+      </div>
+
+      <div class="figure scrollable">
+        <svg viewBox="0 0 960 430" role="img" aria-label="Process flow of an operations request handling process with validation, triage, execution, quality check and rework loops">
+          <g font-family="var(--mono)">
+            <text x="0" y="14" font-size="11" fill="var(--text)">Operations request handling — current-state process flow (generic example)</text>
+            <g fill="var(--panel-2)" stroke="var(--line-2)">
+              <rect x="16" y="50" width="84" height="44" rx="22"/><rect x="130" y="50" width="124" height="44"/>
+              <rect x="580" y="50" width="134" height="44"/><rect x="760" y="50" width="134" height="44"/>
+              <rect x="270" y="190" width="134" height="44"/><rect x="440" y="190" width="134" height="44"/>
+              <rect x="760" y="330" width="134" height="44"/><rect x="540" y="330" width="134" height="44"/>
+              <rect x="420" y="330" width="84" height="44" rx="22"/>
+            </g>
+            <g fill="var(--panel-2)" stroke="var(--line-2)">
+              <path d="M330 28 374 72 330 116 286 72Z"/><path d="M500 28 544 72 500 116 456 72Z"/>
+              <path d="M827 168 871 212 827 256 783 212Z"/>
+            </g>
+            <g font-size="11.5" fill="var(--text)" text-anchor="middle">
+              <text x="58" y="77">Request</text>
+              <text x="192" y="70">Log &amp; classify</text><text x="192" y="84">request</text>
+              <text x="330" y="76">Complete?</text><text x="500" y="76">Standard?</text>
+              <text x="647" y="70">Execute</text><text x="647" y="84">fulfilment</text>
+              <text x="827" y="70">Quality</text><text x="827" y="84">check</text>
+              <text x="337" y="210">Return to</text><text x="337" y="224">requester</text>
+              <text x="507" y="210">Specialist</text><text x="507" y="224">assessment</text>
+              <text x="827" y="216">Pass?</text>
+              <text x="827" y="350">Rework</text><text x="827" y="364">&amp; resubmit</text>
+              <text x="607" y="350">Close</text><text x="607" y="364">&amp; notify</text>
+              <text x="462" y="357">Done</text>
+            </g>
+            <g stroke="var(--line-2)" fill="none" marker-end="url(#ar)">
+              <path d="M100 72H124"/><path d="M254 72H280"/><path d="M374 72H450"/><path d="M544 72H574"/>
+              <path d="M714 72H754"/><path d="M330 116V184"/><path d="M500 116V184"/>
+              <path d="M574 212H640V98"/><path d="M827 94V162"/>
+            </g>
+            <path d="M270 212H192V98" stroke="var(--flag)" fill="none" marker-end="url(#arf)"/>
+            <path d="M827 256V324" stroke="var(--flag)" fill="none" marker-end="url(#arf)"/>
+            <path d="M760 352H690V98" stroke="var(--flag)" fill="none" marker-end="url(#arf)"/>
+            <g stroke="var(--accent)" fill="none" marker-end="url(#ara)">
+              <path d="M783 212H745V352H680"/><path d="M540 352H508"/>
+            </g>
+            <g font-size="10" fill="var(--dim)">
+              <text x="382" y="64">Yes</text><text x="552" y="64">Yes</text>
+              <text x="336" y="146">No</text><text x="506" y="146">No</text><text x="833" y="290">No</text>
+            </g>
+            <text x="751" y="206" font-size="10" fill="var(--accent)">Yes</text>
+            <g font-size="10" fill="var(--flag)">
+              <text x="16" y="146">! two rework loops re-enter at the same point;</text>
+              <text x="16" y="159">neither is measured, so neither is owned</text>
+              <text x="16" y="404">! quality is inspected at the end rather than controlled at classification, where the defect originates</text>
+            </g>
+          </g>
+        </svg>
+        <p class="figcap"><b>Fig. 13 — Process flow.</b> Modelled to the level at which the loops are visible. A flow drawn without its negative branches records what participants believe happens; the negative branches are where elapsed time and cost accumulate.</p>
+      </div>
+
+      <p class="lab">Further artefacts</p>
+      <div class="slot">
+        <div class="t">Decision matrix — client engagement</div>
+        <div class="s">Reserved · artefact to be added</div>
+      </div>
+      <div class="slot">
+        <div class="t">Process &amp; journey diagrams</div>
+        <div class="s">Reserved · artefact to be added</div>
+      </div>
+      <div class="slot">
+        <div class="t">Additional analysis artefact</div>
+        <div class="s">Reserved · artefact to be added</div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="sec wrap">
+      <div class="contactbox">
+        <div>
+          <p class="sec-num"><b>06</b><i></i>Contact</p>
+          <h2>Available for permanent and contract engagements.</h2>
+          <p>Discovery, mid-flight, or approaching a go-live — the first conversation is the same. Tell me the phase you are in.</p>
+        </div>
+        <div class="hero-cta" style="margin:0">
+          <a class="btn solid" href="mailto:[your.email@domain.com]">Email</a>
+          <a class="btn" href="[linkedin-url]">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>
+      <span>[Your Name] · Senior Business Analyst · [City, Country]</span>
+      <span><a href="mailto:[your.email@domain.com]">[your.email@domain.com]</a> · <a href="[linkedin-url]">LinkedIn</a></span>
+    </p>
+  </div>
+</footer>
+
+<script>
+  const PHASES = [
+    {t:"Framing the problem before commitment",
+     d:"Establishing the problem while the cost of being wrong is still low. Current state is reconstructed from whatever exists, including legacy documentation that has not been read recently, and the gaps are raised early — while they remain an adjustment rather than a change request.",
+     tech:["Document analysis","Current state analysis","Stakeholder map","Root cause analysis","Facilitated workshops","Gap analysis"],
+     art:["Problem statement","Current-state process model","Stakeholder map and RACI","Quantified gap analysis","Scope boundary"]},
+    {t:"Converting intent into buildable requirements",
+     d:"Eliciting from the people who own the process as well as those who own the budget, and documenting it so a delivery team can act without interpretation. Where scope moves, the trade-off is named and recorded rather than absorbed.",
+     tech:["Interviews","Facilitated workshops","Live visual modelling","Business rules analysis","State modelling","User stories","MoSCoW"],
+     art:["Stories with acceptance criteria","Business rules catalogue","Data dictionary","Traceability matrix","Prioritised backlog"]},
+    {t:"Working between business and technology",
+     d:"Testing the design against the journeys it must serve and translating in both directions, so that model owners, architecture and business stakeholders are agreeing to the same thing rather than to the same words. The objective in this phase is decisions taken rather than deferred.",
+     tech:["Decision matrix","Decision trees","Interface analysis","Prototyping","Non-functional analysis","Cost-benefit analysis"],
+     art:["Options paper with weighted scoring","Journey and flow models","Decision log","Non-functional requirement set"]},
+    {t:"Maintaining intent through delivery",
+     d:"Answering questions as they arise, assessing change, and validating that what is being built remains what was agreed — including the cases where the agreement itself needs to move.",
+     tech:["Backlog management","Scenario analysis","Acceptance criteria","Reviews and walkthroughs","Risk analysis"],
+     art:["Refined backlog","Change impact assessments","Test scenarios","Updated decision log"]},
+    {t:"Cutover and controlled release",
+     d:"Migration, cutover and the controls that reduce the risk of it going wrong. I have moved data between platforms and taken releases live in billing and payments, where a defective release reaches customers within a day.",
+     tech:["Data mapping","Reconciliation","Risk analysis","Acceptance and evaluation","Observation"],
+     art:["Migration mapping and reconciliation pack","Cutover checklist","Go / no-go criteria","Hypercare plan"]},
+    {t:"Confirming the value, then improving on it",
+     d:"I stay beyond go-live. Hypercare and defect themes come first, then measurement against the baseline agreed before build — whether the intended value was realised, where it was not, and what the next increment of improvement should be. Six years of my telecom work sat in this phase.",
+     tech:["KPIs and metrics","Benefit measurement","Root cause analysis","Process analysis","Data mining","Lessons learned"],
+     art:["Realised benefit against baseline","Defect root-cause themes","Improvement recommendations","Enhancement backlog"]}
+  ];
+  const panel = document.getElementById('panel');
+  const tabs = [...document.querySelectorAll('.phase')];
+  const chips = a => a.map(x => `<li>${x}</li>`).join('');
+  function render(i){
+    const p = PHASES[i];
+    tabs.forEach(t => t.setAttribute('aria-selected', t.dataset.i == i));
+    panel.innerHTML = `<h3>${p.t}</h3><p>${p.d}</p>` +
+      `<p class="lab">Techniques</p><ul class="chiprow">${chips(p.tech)}</ul>` +
+      `<p class="lab">Artefacts produced</p><ul class="chiprow">${chips(p.art)}</ul>`;
+  }
+  tabs.forEach(t => t.addEventListener('click', () => render(t.dataset.i)));
+  document.querySelector('.track').addEventListener('keydown', e => {
+    const cur = tabs.findIndex(t => t.getAttribute('aria-selected') === 'true');
+    let n = null;
+    if(e.key === 'ArrowRight') n = (cur + 1) % tabs.length;
+    if(e.key === 'ArrowLeft') n = (cur - 1 + tabs.length) % tabs.length;
+    if(n !== null){ e.preventDefault(); render(n); tabs[n].focus(); }
+  });
+  render(0);
+
+  // in-page navigation (works inside sandboxed frames where plain anchors do not)
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href').slice(1);
+      const el = document.getElementById(id);
+      if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  // nav highlight
+  const links = [...document.querySelectorAll('.navlinks a')];
+  const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const obs = new IntersectionObserver(es => {
+    es.forEach(e => {
+      const a = map.get(e.target.id);
+      if(a && e.isIntersecting){ links.forEach(l => l.classList.remove('on')); a.classList.add('on'); }
+    });
+  }, {rootMargin:'-58px 0px -70% 0px'});
+  ['about','work','approach','ai','techniques'].forEach(id => {
+    const el = document.getElementById(id); if(el) obs.observe(el);
+  });
+</script>
 </body>
 </html>
